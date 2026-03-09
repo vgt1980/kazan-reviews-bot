@@ -1,0 +1,1 @@
+# kazan-reviews-bot
